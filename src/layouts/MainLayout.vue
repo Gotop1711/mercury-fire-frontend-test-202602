@@ -15,7 +15,7 @@ function onLogout() {
     persistent: true
   }).onOk(() => {
     authStore.logout()
-    router.push('/login')
+    router.push({ name: 'Login' })
   })
 }
 </script>
