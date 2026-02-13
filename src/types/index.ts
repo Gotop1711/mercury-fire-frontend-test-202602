@@ -19,4 +19,6 @@ export interface AccountFormDto {
 
 export interface Account extends AccountFormDto {
   id: string
+  createdAt?: string
+  createdDate?: string
 }

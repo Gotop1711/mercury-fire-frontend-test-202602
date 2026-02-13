@@ -1,1 +1,9 @@
-/* Styles are handled by Quasar */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+	color: #111827;
+	background: #f3f4f6;
+}
