@@ -8,7 +8,6 @@ import AuthLayout from '@/layouts/AuthLayout.vue'
 // Pages
 import LoginPage from '@/pages/LoginPage.vue'
 import DashboardPage from '@/pages/DashboardPage.vue'
-import CreateAccountPage from '@/pages/CreateAccountPage.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -33,16 +32,6 @@ const router = createRouter({
           path: '',
           name: 'Dashboard',
           component: DashboardPage
-        },
-        {
-          path: 'create-account',
-          name: 'CreateAccount',
-          component: CreateAccountPage
-        },
-        {
-          path: 'update-account/:id',
-          name: 'UpdateAccount',
-          component: CreateAccountPage
         }
       ]
     },
