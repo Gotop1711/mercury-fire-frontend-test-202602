@@ -13,10 +13,10 @@ const api = axios.create({
 api.interceptors.request.use(
   (config) => {
     const authStore = useAuthStore()
-    const interviewName = authStore.interviewName
+    const interviewerName = authStore.interviewerName
 
-    if (interviewName) {
-      config.headers['interviewName'] = interviewName
+    if (interviewerName) {
+      config.headers['interviewerName'] = interviewerName
     }
 
     return config

@@ -2,24 +2,24 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 
 export const useAuthStore = defineStore('auth', () => {
-  const interviewName = ref<string | null>(localStorage.getItem('interviewName'))
+  const interviewerName = ref<string | null>(localStorage.getItem('interviewerName'))
 
   function login(name: string) {
-    interviewName.value = name
-    localStorage.setItem('interviewName', name)
+    interviewerName.value = name
+    localStorage.setItem('interviewerName', name)
   }
 
   function logout() {
-    interviewName.value = null
-    localStorage.removeItem('interviewName')
+    interviewerName.value = null
+    localStorage.removeItem('interviewerName')
   }
 
   function isAuthenticated() {
-    return !!interviewName.value
+    return !!interviewerName.value
   }
 
   return {
-    interviewName,
+    interviewerName,
     login,
     logout,
     isAuthenticated

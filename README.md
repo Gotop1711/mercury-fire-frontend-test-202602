@@ -52,4 +52,4 @@ src/
 
 ## Authentication Note
 
-Since the provided API documentation did not include a specific Login endpoint, this application simulates authentication by asking for your "Interview Name". This name is stored in `localStorage` and sent as the `interviewName` header in all API requests, fulfilling the API requirement.
+Since the provided API documentation did not include a specific Login endpoint, this application simulates authentication by asking for your "Interview Name". This name is stored in `localStorage` and sent as the `interviewerName` header in all API requests, fulfilling the API requirement.
