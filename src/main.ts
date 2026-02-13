@@ -1,6 +1,6 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
-import { Quasar, Notify, Loading } from 'quasar'
+import { Quasar, Notify, Loading, Dialog } from 'quasar'
 import router from './router'
 
 // Import icon libraries
@@ -20,7 +20,8 @@ app.use(router)
 app.use(Quasar, {
   plugins: {
     Notify,
-    Loading
+    Loading,
+    Dialog
   },
 })
 
